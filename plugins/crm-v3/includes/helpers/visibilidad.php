@@ -32,6 +32,7 @@ function crm_v3_tipos_internos() {
         'notarias',
         'valuadores',
         'servicios',
+        'crm_analisis',
     );
 }
 
