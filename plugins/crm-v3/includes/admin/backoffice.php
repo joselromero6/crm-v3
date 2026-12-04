@@ -227,6 +227,12 @@ function crm_v3_backoffice_page() {
             <span>Análisis preliminar</span>
         </a>
 
+        <a href="<?php echo esc_url(admin_url('admin.php?page=crm-ficha-tecnica')); ?>"
+           class="crm-bo-link crm-bo-link-destacado">
+            <span class="dashicons dashicons-id-alt"></span>
+            <span>Ficha técnica</span>
+        </a>
+
     </div>
 
 </div>
