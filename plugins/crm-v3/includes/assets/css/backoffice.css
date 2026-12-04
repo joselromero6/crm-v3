@@ -928,3 +928,32 @@ a.crm-bo-comunicado-titulo:hover {
         flex-wrap: wrap;
     }
 }
+
+
+/* Botón "Análisis preliminar" (área de trabajo, lado derecho) */
+.crm-bo-workspace-side {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.crm-bo-link-destacado {
+    border-color: #a8864f;
+    background: #f6f0e4;
+    color: #16324a;
+    font-weight: 600;
+}
+
+.crm-bo-link-destacado .dashicons {
+    color: #a8864f;
+}
+
+.crm-bo-link-destacado:hover {
+    background: #16324a;
+    border-color: #16324a;
+    color: #fff;
+}
+
+.crm-bo-link-destacado:hover .dashicons {
+    color: #e6cf9f;
+}

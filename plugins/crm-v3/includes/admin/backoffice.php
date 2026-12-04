@@ -221,7 +221,11 @@ function crm_v3_backoffice_page() {
 
     <div class="crm-bo-workspace-side">
 
-        <!-- Espacio reservado para próximos módulos -->
+        <a href="<?php echo esc_url(admin_url('admin.php?page=crm-analisis-preliminar')); ?>"
+           class="crm-bo-link crm-bo-link-destacado">
+            <span class="dashicons dashicons-media-document"></span>
+            <span>Análisis preliminar</span>
+        </a>
 
     </div>
 
