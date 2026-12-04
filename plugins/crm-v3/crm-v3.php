@@ -144,6 +144,13 @@ function crm_v3_assets_por_pantalla() {
             ),
         ),
 
+        'crm-ficha-tecnica' => array(
+            'solo_admin' => true,
+            'css' => array(
+                'crm-v3-analisis-preliminar' => array('analisis-preliminar.css', array()),
+            ),
+        ),
+
         'crm-expediente' => array(
             'css' => array(
                 'crm-v3-expediente' => array('crm-expediente.css', array()),
@@ -278,7 +285,9 @@ require_once CRM_V3_PATH . 'includes/modules/crm-contacto-web.php';
 require_once CRM_V3_PATH . 'includes/modules/comunicados.php';
 require_once CRM_V3_PATH . 'includes/modules/crm-comunicados.php';
 require_once CRM_V3_PATH . 'includes/modules/crm-backoffice-contadores.php';
+require_once CRM_V3_PATH . 'includes/modules/crm-documentos.php';
 require_once CRM_V3_PATH . 'includes/modules/crm-analisis-preliminar.php';
 require_once CRM_V3_PATH . 'includes/modules/crm-analisis-preliminar-documento.php';
+require_once CRM_V3_PATH . 'includes/modules/crm-ficha-tecnica.php';
 
 
